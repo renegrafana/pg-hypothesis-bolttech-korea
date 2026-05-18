@@ -1,0 +1,286 @@
+<html>
+<head>
+<style>
+:root{--bg:#ffffff;--card:#f8f9fb;--border:#e2e5ea;--text:#1e1e2e;--muted:#6b7280;--accent:#e85d04;--accent2:#2563eb;--green:#16a34a;--red:#dc2626;--yellow:#b45309}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;padding:2rem;max-width:960px;margin:0 auto}
+h1{font-size:1.8rem;font-weight:700;margin-bottom:.25rem;color:#111}
+h2{font-size:1.35rem;font-weight:600;margin:2rem 0 1rem;color:#111;border-bottom:1px solid var(--border);padding-bottom:.5rem}
+h3{font-size:1.1rem;font-weight:600;margin:1.5rem 0 .75rem;color:var(--accent)}
+h4{font-size:1rem;font-weight:600;margin:1rem 0 .5rem;color:#333}
+p{margin-bottom:.75rem}
+a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
+.subtitle{color:var(--muted);font-size:.95rem;margin-bottom:1.5rem}
+.meta-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.5rem;background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1rem;margin-bottom:2rem}
+.meta-strip .item{font-size:.85rem}.meta-strip .label{color:var(--muted);display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.05em}
+.confidence{display:inline-block;padding:2px 10px;border-radius:4px;font-weight:600;font-size:.85rem}
+.conf-med{background:#fef3c7;color:var(--yellow)}
+.conf-low{background:#fee2e2;color:var(--red)}
+.conf-high{background:#dcfce7;color:var(--green)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.5rem;margin-bottom:1.5rem}
+.card h3{margin-top:0}
+.vd-line{font-size:.85rem;color:var(--muted);margin-bottom:1rem;line-height:1.5}
+ul{padding-left:1.25rem;margin-bottom:.75rem}li{margin-bottom:.35rem;font-size:.92rem}
+table{width:100%;border-collapse:collapse;margin-bottom:1rem;font-size:.85rem}
+th{background:#eef1f5;color:var(--muted);text-align:left;padding:8px 10px;border-bottom:1px solid var(--border);font-weight:600;text-transform:uppercase;font-size:.75rem;letter-spacing:.04em}
+td{padding:8px 10px;border-bottom:1px solid var(--border);vertical-align:top}
+.score-pos{color:var(--green);font-weight:600}.score-neg{color:var(--red);font-weight:600}
+.gap{background:#fef2f2;border-left:3px solid var(--red);padding:.75rem 1rem;border-radius:0 6px 6px 0;margin-bottom:.5rem;font-size:.9rem}
+.discovery{background:#eff6ff;border-left:3px solid var(--accent2);padding:.75rem 1rem;border-radius:0 6px 6px 0;margin-bottom:.5rem;font-size:.9rem}
+.tag{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:3px;margin-right:4px}
+.tag-partner{background:#f3e8ff;color:#7c3aed}
+.tag-prospect{background:#dbeafe;color:#1d4ed8}
+.tag-competitor{background:#fee2e2;color:#b91c1c}
+</style>
+</head>
+<body>
+
+<h1>PG Hypothesis: Bolttech Korea</h1>
+<p class="subtitle">
+<span class="tag tag-prospect">Prospect</span>
+<span class="tag tag-partner">Partner: Rockplace</span>
+<span class="tag tag-competitor">Incumbent: Datadog</span>
+&nbsp;—&nbsp; Generated 2026-05-14
+</p>
+
+<div class="meta-strip">
+<div class="item"><span class="label">AE</span>Brandon Wong</div>
+<div class="item"><span class="label">SDR</span>Pyae Aung</div>
+<div class="item"><span class="label">SE</span>Filippo de Martinis</div>
+<div class="item"><span class="label">ARR</span>$0 (Free tier)</div>
+<div class="item"><span class="label">Funnel</span>5. Free / Trial Usage</div>
+<div class="item"><span class="label">Industry</span>Insurance / Insurtech</div>
+<div class="item"><span class="label">HQ</span>Singapore (Korea ops)</div>
+<div class="item"><span class="label">Meetings L90D</span>1</div>
+</div>
+
+<!-- ============================================================ -->
+<h2>Top 3 Playbooks</h2>
+<!-- ============================================================ -->
+
+<!-- =================== #1 FIRST PANE OF GLASS =================== -->
+<div class="card">
+<h3>1. First Pane of Glass</h3>
+<p><strong>Confidence:</strong> <span class="confidence conf-med">MED</span> &nbsp;(7 / 12 pts — 58%)</p>
+<p class="vd-line"><strong>Value drivers:</strong> Primary: <strong>Accelerate Time to Market</strong> (MED — anchored in <a href="https://techcrunch.com/2025/06/04/singapore-based-insurtech-bolttech-closes-147m-series-c-at-a-2-1b-valuation/">TechCrunch, Jun 2025</a>, <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">AI Lunch &amp; Learn Seoul</a>); Secondary: <strong>Maximize Customer Retention</strong> (MED — anchored in <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">AI Lunch &amp; Learn Seoul</a>)</p>
+
+<h4>PG Hypothesis</h4>
+
+<p><strong>Why do anything?</strong></p>
+<ul>
+<li>Engineers scaling a 220+ microservice platform across 37 countries can't afford to waste time deciding which tool to open — context-switching between Datadog and Elasticsearch slows troubleshooting and blocks feature delivery.</li>
+<li>The Korea team reported difficulty prioritizing critical issues and noisy alerts in their current Datadog setup, directly impeding their ability to detect and respond to production incidents. <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">AI Lunch &amp; Learn Seoul</a></li>
+<li>With 5 acquisitions completed (mTek, Digital Care, Axle Asia) and a potential MoneyHero deal in diligence, inherited observability tooling across acquired entities will multiply tool sprawl and slow onboarding. <a href="https://www.insurancejournal.com/news/international/2026/02/25/859536.htm">Insurance Journal, Feb 2026</a></li>
+</ul>
+
+<p><strong>Why Grafana?</strong></p>
+<ul>
+<li>A vendor-neutral first pane of glass — built on Prometheus, OpenTelemetry, and open standards — means Bolttech can visualize Datadog, Elasticsearch, and any future telemetry sources in one view without ripping and replacing on day one.</li>
+<li>Grafana presented its ability to integrate with existing Datadog instances during the Seoul Lunch &amp; Learn, demonstrating the "Big Tent" approach that lets them overlay Grafana without an immediate migration. <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">AI Lunch &amp; Learn Seoul</a></li>
+<li>HG Insights confirms Elasticsearch at high intensity and Kubernetes at low intensity — Grafana natively supports both as data sources, unifying the stack immediately. <em>(from HG Insights)</em></li>
+</ul>
+
+<p><strong>Why now?</strong></p>
+<ul>
+<li>The Korea team is actively evaluating: they accepted a Grafana Cloud trial offer after the May 7 meeting and engaged three team members (Sangmin, Sanggil, Garam) — momentum is live. <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">AI Lunch &amp; Learn Seoul</a></li>
+<li>Bolttech's $147M Series C explicitly earmarks R&amp;D and AI investment — observability modernization fits the investment thesis for scaling their platform. <a href="https://techcrunch.com/2025/06/04/singapore-based-insurtech-bolttech-closes-147m-series-c-at-a-2-1b-valuation/">TechCrunch, Jun 2025</a></li>
+</ul>
+
+<h4>Discovery Questions</h4>
+<div class="discovery">
+<ul>
+<li>"How do your teams currently manage observability data across different tools and systems?"</li>
+<li>"Are you able to correlate metrics, logs, and traces effectively across your observability stack?"</li>
+<li>"Have you experienced delays in resolving issues due to disconnected tools or data silos?"</li>
+<li>"Would you say the inability to view all your observability data in one place slows down your team's ability to respond to incidents?"</li>
+<li>"How has vendor lock-in impacted your ability to evolve your observability strategy?"</li>
+</ul>
+</div>
+
+<h4>Qualifying Evidence</h4>
+<table>
+<tr><th>Question</th><th>Evidence</th><th>Score</th></tr>
+<tr><td>Multiple observability tools (tool sprawl)?</td><td>Datadog (confirmed incumbent, <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">meeting</a>) + Elasticsearch at high intensity <em>(from HG Insights)</em> + Kubernetes <em>(from HG Insights)</em></td><td class="score-pos">+3</td></tr>
+<tr><td>Pain around context-switching / slow RCA?</td><td>"Difficulty prioritizing critical issues within their Datadog setup" — partial evidence of RCA friction <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">meeting</a></td><td class="score-pos">+1</td></tr>
+<tr><td>Siloed monitoring, no correlation across metrics/logs/traces?</td><td>Datadog for monitoring + separate Elasticsearch footprint — partial evidence of siloed stacks <em>(from HG Insights + meeting)</em></td><td class="score-pos">+1</td></tr>
+<tr><td>Active consolidation initiative?</td><td>No direct evidence</td><td>0</td></tr>
+<tr><td>Inherited tooling from M&A?</td><td>5 acquisitions to date across Kenya, Poland, Singapore, Switzerland. Inherited tooling likely. <a href="https://tracxn.com/d/acquisitions/acquisitions-by-bolttech/__yAPOMD2zi91d5klAXGHMieuYrjPw6LTbG8LLUC-c5uc">Tracxn</a></td><td class="score-pos">+1</td></tr>
+<tr><td>Recent SLA breaches or RCA delays from fragmented observability?</td><td>"Challenges with alert noise and difficulty prioritizing critical issues" — partial evidence of delayed response <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">meeting</a></td><td class="score-pos">+1</td></tr>
+</table>
+
+<h4>Disqualifying Evidence</h4>
+<table>
+<tr><th>Question</th><th>Evidence</th><th>Score</th></tr>
+<tr><td>Already fully consolidated on Grafana Cloud?</td><td>No — $0 ARR, Free tier, no consumption <em>(from usage)</em></td><td>0</td></tr>
+<tr><td>Recently signed multi-year deal with a competitor?</td><td>No evidence</td><td>0</td></tr>
+<tr><td>Small org with only 1–2 monitoring tools?</td><td>No — $2.1B valuation, 37 countries, 220+ microservices <a href="https://techcrunch.com/2025/06/04/singapore-based-insurtech-bolttech-closes-147m-series-c-at-a-2-1b-valuation/">TechCrunch</a></td><td>0</td></tr>
+<tr><td>Previously evaluated Grafana and chose not to consolidate?</td><td>No — first evaluation</td><td>0</td></tr>
+<tr><td>Active resistance from teams?</td><td>No — Korea team accepted trial offer <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">meeting</a></td><td>0</td></tr>
+</table>
+</div>
+
+<!-- =================== #2 AI OBSERVABILITY =================== -->
+<div class="card">
+<h3>2. AI Observability (Sigil)</h3>
+<p><strong>Confidence:</strong> <span class="confidence conf-med">MED</span> &nbsp;(6 / 12 pts — 50%)</p>
+<p class="vd-line"><strong>Value drivers:</strong> Primary: <strong>Accelerate Time to Market</strong> (MED — anchored in <a href="https://www.raptorgroup.com/news/bolttech-integrates-aws-gen-ai-to-enhance-efficiency/">Raptor Group, Jun 2025</a>, <a href="https://bolttech.io/insights/redefining-the-future-of-insurance-with-generative-ai-what-were-learning-at-bolttech/">bolttech.io, Jun 2025</a>); Secondary: <strong>Lower TCO</strong> (MED — anchored in <a href="https://bolttech.io/insights/how-bolttech-boosted-salesefficiency-and-revenue-with-ai/">bolttech.io, Jul 2025</a>)</p>
+
+<h4>PG Hypothesis</h4>
+
+<p><strong>Why do anything?</strong></p>
+<ul>
+<li>Bolttech is shipping AI into production at speed — GenAI Factory on AWS Bedrock, AI for Agencies, multi-language content generation, and predictive analytics — and can't afford blind spots in model behavior, cost, or quality as these features scale to 700+ distribution partners.</li>
+<li>Their CTO David Lynch publicly states they route prompts through different models depending on language and complexity, selecting for latency, cost, and output quality — meaning AI cost and quality monitoring is already a recognized concern. <a href="https://bolttech.io/insights/redefining-the-future-of-insurance-with-generative-ai-what-were-learning-at-bolttech/">bolttech.io, Jun 2025</a></li>
+<li>The Korea team specifically piloted GenAI Factory in Korean for insurance policy queries — production AI in a regulated market with no observability creates compliance and quality risk. <a href="https://www.raptorgroup.com/news/bolttech-integrates-aws-gen-ai-to-enhance-efficiency/">Raptor Group, Jun 2025</a></li>
+</ul>
+
+<p><strong>Why Grafana?</strong></p>
+<ul>
+<li>Standalone LLM observability tools (Langfuse, Arize) can't correlate model behavior with the infrastructure underneath — Sigil treats conversations as a first-class telemetry signal alongside metrics, logs, traces, and profiles in one view.</li>
+<li>Sigil is OTel-based, framework-agnostic (supports LangChain, OpenAI Agents, AWS Strands SDK), and doesn't lock Bolttech into a single AI framework as they experiment across providers and languages. <a href="https://bolttech.io/insights/how-agentic-ai-is-shifting-embedded-insurance-towards-intelligent-protection/">bolttech.io, Apr 2026</a></li>
+<li>Bolttech already uses Databricks for ML pipelines — Grafana's Big Tent approach can unify AI observability alongside their existing data stack without requiring platform replacement.</li>
+</ul>
+
+<p><strong>Why now?</strong></p>
+<ul>
+<li>AI for Agencies launched Oct 2025 with agentic AI features scaling across the business — every month without production AI observability increases the risk of undetected hallucinations, cost overruns, or quality regressions hitting live insurance transactions. <a href="https://bolttech.io/news/bolt-announces-launch-of-ai-for-agencies/">bolttech.io, Oct 2025</a></li>
+<li>$147M Series C explicitly funds R&amp;D and AI — the budget to invest in observability tooling exists now. <a href="https://techcrunch.com/2025/06/04/singapore-based-insurtech-bolttech-closes-147m-series-c-at-a-2-1b-valuation/">TechCrunch, Jun 2025</a></li>
+</ul>
+
+<h4>Discovery Questions</h4>
+<div class="discovery">
+<ul>
+<li>"How are you monitoring your GenAI Factory and AI for Agencies models in production today — cost per query, latency, error rates, hallucination detection?"</li>
+<li>"When you route prompts to different models by language and complexity, how do you compare quality and cost across those routes?"</li>
+<li>"If an AI agent produces a bad insurance policy response in Korean, how long does it take your team to detect and triage that?"</li>
+<li>"Are you tracking token usage and LLM API costs per agent / per route, or is AI spend currently opaque?"</li>
+<li>"What governance or guardrails do you have around AI output quality in production, and how do you score conversations?"</li>
+</ul>
+</div>
+
+<h4>Qualifying Evidence</h4>
+<table>
+<tr><th>Question</th><th>Evidence</th><th>Score</th></tr>
+<tr><td>Deploying LLMs/AI in production?</td><td>GenAI Factory on AWS Bedrock, AI for Agencies, multi-language content generation, predictive analytics, AI-driven sales optimization <a href="https://www.raptorgroup.com/news/bolttech-integrates-aws-gen-ai-to-enhance-efficiency/">Raptor Group</a></td><td class="score-pos">+3</td></tr>
+<tr><td>Concerned about LLM costs / token usage?</td><td>"Model selection for latency, cost, and output quality" — partial evidence of cost awareness <a href="https://bolttech.io/insights/redefining-the-future-of-insurance-with-generative-ai-what-were-learning-at-bolttech/">bolttech.io</a></td><td class="score-pos">+1</td></tr>
+<tr><td>Need to monitor prompt quality / detect hallucinations?</td><td>"Guardrails for privacy, bias detection, and accuracy built in from the start" — partial evidence <a href="https://bolttech.io/insights/redefining-the-future-of-insurance-with-generative-ai-what-were-learning-at-bolttech/">bolttech.io</a></td><td class="score-pos">+1</td></tr>
+<tr><td>Using Grafana Cloud, extending to AI workloads?</td><td>Not on Grafana Cloud yet</td><td>0</td></tr>
+<tr><td>AI/ML platform team or initiative?</td><td>David Lynch (Group CTO/COO) leading AI strategy; dedicated Gen AI Factory team <a href="https://bolttech.io/insights/redefining-the-future-of-insurance-with-generative-ai-what-were-learning-at-bolttech/">bolttech.io</a></td><td class="score-pos">+1</td></tr>
+<tr><td>Already adopting OTel?</td><td>No evidence of OTel adoption</td><td>0</td></tr>
+</table>
+
+<h4>Disqualifying Evidence</h4>
+<table>
+<tr><th>Question</th><th>Evidence</th><th>Score</th></tr>
+<tr><td>Previously evaluated AI Observability?</td><td>No — first engagement</td><td>0</td></tr>
+<tr><td>Invested in competing AI/LLM observability?</td><td>No evidence</td><td>0</td></tr>
+<tr><td>No AI workloads in production?</td><td>Clear: heavy AI production workloads</td><td>0</td></tr>
+<tr><td>AI isolated to data science team?</td><td>No — company-wide AI strategy from CEO down</td><td>0</td></tr>
+<tr><td>Minimal AI workloads (SaaS-only)?</td><td>No — custom-built AI (GenAI Factory, AI for Agencies)</td><td>0</td></tr>
+</table>
+</div>
+
+<!-- =================== #3 IRM =================== -->
+<div class="card">
+<h3>3. Grafana IRM</h3>
+<p><strong>Confidence:</strong> <span class="confidence conf-low">LOW</span> &nbsp;(4 / 12 pts — 33%)</p>
+<p class="vd-line"><strong>Value drivers:</strong> Primary: <strong>Maximize Customer Retention</strong> (MED — anchored in <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">AI Lunch &amp; Learn Seoul</a>); Secondary: <strong>Lower TCO</strong> (MED — anchored in <a href="https://bolttech.io/insights/how-bolttech-boosted-salesefficiency-and-revenue-with-ai/">bolttech.io, Jul 2025</a>)</p>
+
+<h4>PG Hypothesis</h4>
+
+<p><strong>Why do anything?</strong></p>
+<ul>
+<li>Alert fatigue and noisy alerting directly impede incident response — when a customer-facing insurance transaction fails, every minute of delayed detection costs partner trust and premium revenue across Bolttech's 700+ distribution partners.</li>
+<li>The Korea team explicitly stated they struggle with alert noise and difficulty prioritizing critical issues within their Datadog setup — the current tooling is generating more noise than signal. <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">AI Lunch &amp; Learn Seoul</a></li>
+<li>Grafana presented AI-powered incident management and root cause analysis as a direct response to this pain, and the team was engaged enough to accept a trial. <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">AI Lunch &amp; Learn Seoul</a></li>
+</ul>
+
+<p><strong>Why Grafana?</strong></p>
+<ul>
+<li>Grafana IRM places on-call, alerting, and the incident timeline next to the metrics, logs, and traces teams already use — eliminating the context-switch between a separate incident tool and the monitoring stack that slows root cause analysis.</li>
+<li>AI-powered Investigations surface root cause 3.5× faster than manual investigation by correlating across all telemetry signals simultaneously — directly addressing Bolttech's stated prioritization pain.</li>
+<li>Active user pricing ($20/active user/month) vs. PagerDuty's provisioned-seat model typically saves 40–60% — and ML-based alerting and AIOps are included, not $699/month add-ons.</li>
+</ul>
+
+<p><strong>Why now?</strong></p>
+<ul>
+<li>The May 7 Seoul Lunch &amp; Learn demonstrated active engagement from three Bolttech Korea engineers — trial has been offered and momentum is live. <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">AI Lunch &amp; Learn Seoul</a></li>
+<li>IRM first-used signals from a Bolttech-linked org appeared in March, April, and May 2026 — someone is already experimenting with Grafana IRM features. <em>(from signals)</em></li>
+</ul>
+
+<h4>Discovery Questions</h4>
+<div class="discovery">
+<ul>
+<li>"When an alert fires at 2am, how does the right engineer find out and how do they get from alert to root cause?"</li>
+<li>"How many of your provisioned on-call users actually respond to incidents in a given month?"</li>
+<li>"What's your current MTTR, and how has alert noise impacted your team's ability to prioritize real incidents?"</li>
+<li>"Are you using a formal incident management tool (PagerDuty, OpsGenie, etc.) or is alert response ad-hoc / Slack-based?"</li>
+<li>"How do you conduct post-incident reviews today — are they consistently completed?"</li>
+<li>"Is there a consolidation initiative underway to reduce the number of tools in your incident management workflow?"</li>
+</ul>
+</div>
+
+<h4>Qualifying Evidence</h4>
+<table>
+<tr><th>Question</th><th>Evidence</th><th>Score</th></tr>
+<tr><td>Alert fatigue, noisy alerts, slow incident response?</td><td>"Challenges with alert noise and difficulty prioritizing critical issues within their Datadog setup" <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">meeting</a></td><td class="score-pos">+3</td></tr>
+<tr><td>Using Grafana Alerting but lacking on-call/escalations?</td><td>Not on Grafana yet <em>(from usage)</em></td><td>0</td></tr>
+<tr><td>Want to reduce context-switching between monitoring &amp; incident tools?</td><td>Grafana presented "ability to integrate with existing Datadog" for improved alert management — partial interest <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">meeting</a></td><td class="score-pos">+1</td></tr>
+<tr><td>Measuring MTTR/MTTA, seeking improvement?</td><td>No explicit evidence</td><td>0</td></tr>
+<tr><td>Consolidation initiative for alerting/on-call/incident?</td><td>No explicit evidence</td><td>0</td></tr>
+<tr><td>First-time IRM buyer (no formal tool, manual response)?</td><td>Unclear what IRM tool they use beyond Datadog alerting — partial <a href="https://us-53469.app.gong.io/call?id=3763374931904356448">meeting</a></td><td class="score-pos">+1</td></tr>
+</table>
+
+<h4>Disqualifying Evidence</h4>
+<table>
+<tr><th>Question</th><th>Evidence</th><th>Score</th></tr>
+<tr><td>Previously evaluated Grafana IRM?</td><td>No — first engagement</td><td>0</td></tr>
+<tr><td>Recently deployed/renewed PagerDuty or incident.io?</td><td>No evidence</td><td>0</td></tr>
+<tr><td>Strong on-call/incident manager owning existing tooling?</td><td>No evidence</td><td>0</td></tr>
+<tr><td>Not using Grafana for monitoring?</td><td>Correct — not yet on Grafana <em>(from usage)</em></td><td class="score-neg">-1</td></tr>
+<tr><td>IRM deeply integrated into ITSM workflows?</td><td>No evidence</td><td>0</td></tr>
+</table>
+</div>
+
+<!-- ============================================================ -->
+<h2>Full Playbook Ranking</h2>
+<!-- ============================================================ -->
+
+<table>
+<tr><th>Rank</th><th>Playbook</th><th>Category</th><th>Score</th><th>Max</th><th>%</th><th>Confidence</th></tr>
+<tr><td>1</td><td><strong>First Pane of Glass</strong></td><td>General-purpose</td><td>7</td><td>12</td><td>58%</td><td><span class="confidence conf-med">MED</span></td></tr>
+<tr><td>2</td><td><strong>AI Observability (Sigil)</strong></td><td>Product-whitespace</td><td>6</td><td>12</td><td>50%</td><td><span class="confidence conf-med">MED</span></td></tr>
+<tr><td>3</td><td><strong>Grafana IRM</strong></td><td>Product-whitespace</td><td>4</td><td>12</td><td>33%</td><td><span class="confidence conf-low">LOW</span></td></tr>
+<tr><td>4</td><td>Application Observability</td><td>Product-whitespace</td><td>2</td><td>12</td><td>17%</td><td><span class="confidence conf-low">LOW</span></td></tr>
+<tr><td>5</td><td>Datadog Takeout</td><td>Competitive</td><td>1</td><td>10</td><td>10%</td><td><span class="confidence conf-low">LOW</span></td></tr>
+<tr><td>6</td><td>Elastic Takeout</td><td>Competitive</td><td>1</td><td>10</td><td>10%</td><td><span class="confidence conf-low">LOW</span></td></tr>
+<tr><td>—</td><td colspan="6"><em>OSS to Cloud, Splunk/NR/PD Takeout, k6, Frontend O11y, DB O11y, Profiles, Synthetics — filtered out (no evidence or instant disqualifier)</em></td></tr>
+</table>
+
+<p style="font-size:.85rem;color:var(--muted);margin-top:.5rem"><strong>Note on Datadog Takeout:</strong> Although Datadog is the confirmed incumbent and the Korea team is evaluating alternatives, the Datadog Takeout scorecard questions focus on pricing/cost pain, lock-in concerns, and OTel exploration — none of which were evidenced in the May 7 meeting. The <em>functional</em> pain (alert noise, prioritization difficulty) maps better to First Pane of Glass and IRM. Datadog Takeout becomes actionable once pricing pain or renewal timing is confirmed in discovery.</p>
+
+<!-- ============================================================ -->
+<h2>Evidence Gaps</h2>
+<!-- ============================================================ -->
+
+<p>The following information would improve confidence in these recommendations.</p>
+
+<div class="gap"><strong>Datadog contract details:</strong> No visibility into Datadog contract term, renewal date, or spend. Confirming pricing pain or an upcoming renewal would unlock the Datadog Takeout scorecard. <a href="https://grafanalabs.lightning.force.com/0018W00001rPUiWQAW">Account record</a></div>
+
+<div class="gap"><strong>Economic Buyer:</strong> No EB identified for the Korea operations. Sangmin, Sanggil, and Garam attended the meeting — roles and decision authority are unknown. Discovery should identify who owns budget for observability tooling in Korea. <a href="https://grafanalabs.lightning.force.com/0018W00001rPUiWQAW">Account record</a></div>
+
+<div class="gap"><strong>Incident management tooling:</strong> Unknown whether Bolttech uses PagerDuty, OpsGenie, or relies solely on Datadog alerting for on-call/incident response. Confirming their current IRM tool would significantly sharpen the IRM hypothesis.</div>
+
+<div class="gap"><strong>Decision Process:</strong> Unclear how the Korea team relates to Singapore HQ for procurement decisions. Is Korea autonomous for tooling, or does Singapore approve? Understanding this shapes the engagement model with Rockplace.</div>
+
+<div class="gap"><strong>Rockplace partner leverage:</strong> Rockplace (Korea-based IT partner) is involved but their existing relationship with Bolttech Korea is unconfirmed. Discovery should clarify: does Rockplace already service Bolttech's infrastructure? Are they a trusted advisor or net-new to the account?</div>
+
+<div class="gap"><strong>OpenTelemetry adoption:</strong> No evidence of OTel usage. Confirming whether Bolttech is exploring or has adopted OTel would unlock De-risk Business Operations as a value driver and strengthen both First Pane of Glass and AI Observability plays.</div>
+
+<div class="gap"><strong>Korea-specific tech stack:</strong> The May 7 meeting confirmed Datadog usage for the Korea team, but the full Korea infrastructure (cloud provider, container orchestration, databases) is unknown beyond global-level HG Insights data.</div>
+
+<hr style="margin:2rem 0;border-color:var(--border)">
+<p style="font-size:.8rem;color:var(--muted)"><strong>Sources:</strong> Territory Navigator, dim_sfdc_accounts, dim_sfdc_opportunities, revops_reporting_activity_tracking_unified, revops_reporting_territory_intel_signals, Exa web research (bolttech.io, TechCrunch, Insurance Journal, Raptor Group, Tracxn). Gong call ID 3763374931904356448. SFDC Account: <a href="https://grafanalabs.lightning.force.com/0018W00001rPUiWQAW">0018W00001rPUiWQAW</a>. Rockplace SFDC: <a href="https://grafanalabs.lightning.force.com/001Vu00000NKbQtIAL">001Vu00000NKbQtIAL</a>.</p>
+
+</body>
+</html>
